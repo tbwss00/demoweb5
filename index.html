@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="True Blue Welding Services Ltd Pty – Soldadura estructural, fabricación metálica e instalación profesional en Sydney, Australia."/>
+<meta property="og:title" content="True Blue Welding Services"/>
+<meta property="og:description" content="Soldadura estructural, fabricación metálica y proyectos industriales en Sydney."/>
+<meta property="og:type" content="website"/>
+<title>True Blue Welding Services</title>
+<link rel="stylesheet" href="styles.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ══ HEADER ══════════════════════════════════════════════════════════════ -->
+<header id="header">
+  <div class="container header-inner">
+    <a href="#inicio" class="logo-link">
+      <div class="logo-box">
+        <span class="logo-true">TRUE BLUE</span>
+        <span class="logo-sub">WELDING SERVICES</span>
+      </div>
+    </a>
+
+    <nav id="nav">
+      <a href="#inicio"    class="nav-link active" data-key="nav_inicio">Inicio</a>
+      <a href="#servicios" class="nav-link"         data-key="nav_servicios">Servicios</a>
+      <a href="#proyectos" class="nav-link"         data-key="nav_proyectos">Proyectos</a>
+      <a href="#acerca"    class="nav-link"         data-key="nav_acerca">Acerca De</a>
+      <a href="#contacto"  class="nav-link"         data-key="nav_contacto">Contáctanos</a>
+      <a href="#cotizacion" class="btn-cta"         data-key="nav_cta">Obtener Cotización ↗</a>
+    </nav>
+
+    <div class="lang-switcher">
+      <button onclick="setLang('es')" class="lang-btn" id="btn-es">🇪🇸 ES</button>
+      <button onclick="setLang('en')" class="lang-btn" id="btn-en">🇦🇺 EN</button>
+    </div>
+
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ══ HERO ═════════════════════════════════════════════════════════════════ -->
+<section id="inicio" class="hero">
+  <div class="hero-overlay"></div>
+  <img class="hero-bg" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80" alt="Welding hero"/>
+  <div class="container hero-content">
+    <p class="label" data-key="hero_label">SOLDADURA PROFESIONAL · SYDNEY, AUSTRALIA</p>
+    <h1 data-key="hero_h1">Soldamos el acero.<br>Construimos el futuro.</h1>
+    <p class="hero-sub" data-key="hero_sub">Fabricación metálica, soldadura estructural e instalación en sitio con precisión y seguridad certificada.</p>
+    <div class="hero-btns">
+      <a href="#cotizacion" class="btn-primary" data-key="hero_cta1">Solicitar Cotización ↗</a>
+      <a href="#servicios"  class="btn-outline"  data-key="hero_cta2">Ver Servicios</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS ═════════════════════════════════════════════════════════════════ -->
+<section class="stats-bar">
+  <div class="container stats-grid">
+    <div class="stat"><span class="stat-num">12+</span><span class="stat-lbl" data-key="stat1">Años de experiencia</span></div>
+    <div class="stat"><span class="stat-num">350+</span><span class="stat-lbl" data-key="stat2">Proyectos completados</span></div>
+    <div class="stat"><span class="stat-num">98%</span><span class="stat-lbl" data-key="stat3">Clientes satisfechos</span></div>
+    <div class="stat"><span class="stat-num">40+</span><span class="stat-lbl" data-key="stat4">Socios industriales</span></div>
+  </div>
+</section>
+
+<!-- ══ SERVICIOS ═════════════════════════════════════════════════════════════ -->
+<section id="servicios" class="section bg-white">
+  <div class="container">
+    <div class="section-header two-col">
+      <div>
+        <p class="label" data-key="serv_label">NUESTROS SERVICIOS</p>
+        <h2 data-key="serv_h2">Soluciones que cubren cada necesidad de tu proyecto</h2>
+        <a href="#cotizacion" class="btn-dark" data-key="serv_cta">Todos los Servicios ↗</a>
+      </div>
+    </div>
+    <div class="services-grid">
+
+      <div class="serv-card">
+        <div class="serv-icon">🏗️</div>
+        <h3 data-key="s1_t">Soldadura Estructural</h3>
+        <p data-key="s1_d">Uniones y refuerzos de acero para edificios comerciales, galpones, pasarelas y estructuras de carga. Cumplimiento AS/NZS 1554.</p>
+      </div>
+
+      <div class="serv-card">
+        <div class="serv-icon">🏭</div>
+        <h3 data-key="s2_t">Fabricación a Medida</h3>
+        <p data-key="s2_d">Diseño y fabricación de piezas, marcos, soportes, escaleras, barandas y estructuras según planos o especificaciones del cliente.</p>
+      </div>
+
+      <div class="serv-card">
+        <div class="serv-icon">🔧</div>
+        <h3 data-key="s3_t">Instalación en Sitio</h3>
+        <p data-key="s3_d">Montaje y fijación de estructuras metálicas directamente en obra, con equipo certificado y control de calidad en cada etapa.</p>
+      </div>
+
+      <div class="serv-card">
+        <div class="serv-icon">🏠</div>
+        <h3 data-key="s4_t">Sector Residencial</h3>
+        <p data-key="s4_d">Portones, barandas, pérgolas, carports, escaleras de acero y herrería decorativa para viviendas y conjuntos residenciales.</p>
+      </div>
+
+      <div class="serv-card">
+        <div class="serv-icon">⚙️</div>
+        <h3 data-key="s5_t">Mantenimiento Industrial</h3>
+        <p data-key="s5_d">Reparación y mantenimiento de equipos, maquinaria, tanques, tuberías y estructuras existentes con soldadura MIG, TIG y electroduro.</p>
+      </div>
+
+      <div class="serv-card">
+        <div class="serv-icon">🚛</div>
+        <h3 data-key="s6_t">Mobile Welding</h3>
+        <p data-key="s6_d">Servicio de soldadura móvil a domicilio en el área de Sydney y alrededores. Llevamos el taller hasta tu obra o propiedad.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROYECTOS ══════════════════════════════════════════════════════════════ -->
+<section id="proyectos" class="section bg-light">
+  <div class="container">
+    <div class="proj-header">
+      <div>
+        <p class="label" data-key="proj_label">PROYECTOS DESTACADOS</p>
+        <h2 data-key="proj_h2">Construimos proyectos duraderos</h2>
+      </div>
+      <a href="#cotizacion" class="btn-dark" data-key="proj_cta">Todos los Proyectos ↗</a>
+    </div>
+    <div class="proj-grid">
+
+      <div class="proj-card">
+        <img src="img/Industrial.jpg" alt="Estructura acero industrial"/>
+        <div class="proj-info">
+          <span class="proj-tag" data-key="pt_ind">Industrial</span>
+          <h4 data-key="p1_t">Galpón Industrial – Wetherill Park</h4>
+          <p data-key="p1_d">Fabricación e instalación de estructura primaria de acero de 2400 m², incluye correas, arriostramiento y cubierta.</p>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800&q=80" alt="Soldador en obra"/>
+        <div class="proj-info">
+          <span class="proj-tag" data-key="pt_com">Comercial</span>
+          <h4 data-key="p2_t">Centro Logístico – Blacktown</h4>
+          <p data-key="p2_d">Montaje de mezzanine de acero inoxidable y plataformas de carga para complejo de distribución.</p>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80" alt="Soldadura estructural exterior"/>
+        <div class="proj-info">
+          <span class="proj-tag" data-key="pt_res">Residencial</span>
+          <h4 data-key="p3_t">Barandas y Escaleras – Parramatta</h4>
+          <p data-key="p3_d">Fabricación e instalación de barandas de acero inoxidable y escaleras de zanca lateral en complejo de 6 unidades.</p>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&q=80" alt="Tubería industrial"/>
+        <div class="proj-info">
+          <span class="proj-tag" data-key="pt_ind">Industrial</span>
+          <h4 data-key="p4_t">Piping & Tuberías – Port Botany</h4>
+          <p data-key="p4_d">Soldadura de tuberías de acero al carbono y acero inoxidable para planta de procesamiento de fluidos.</p>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Portón metálico residencial"/>
+        <div class="proj-info">
+          <span class="proj-tag" data-key="pt_res">Residencial</span>
+          <h4 data-key="p5_t">Portones & Carport – Hills District</h4>
+          <p data-key="p5_d">Diseño, fabricación y montaje de portón corredizo motorizado y estructura de carport para propiedad privada.</p>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80" alt="Construcción estructura metálica"/>
+        <div class="proj-info">
+          <span class="proj-tag" data-key="pt_com">Comercial</span>
+          <h4 data-key="p6_t">Retrofit Estructural – CBD Sydney</h4>
+          <p data-key="p6_d">Refuerzo y reparación de estructura de acero existente en edificio comercial de 8 niveles en el área central de Sydney.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ ACERCA DE ══════════════════════════════════════════════════════════════ -->
+<section id="acerca" class="section bg-white">
+  <div class="container about-grid">
+    <div class="about-text">
+      <p class="label" data-key="ab_label">ACERCA DE</p>
+      <h2 data-key="ab_h2">Soldadores profesionales con compromiso real</h2>
+      <p data-key="ab_p1">True Blue Welding Services Ltd Pty es una empresa australiana con base en Sydney, especializada en soldadura estructural, fabricación metálica a medida e instalación en sitio para el sector residencial, comercial e industrial.</p>
+      <p data-key="ab_p2">Trabajamos bajo las normas AS/NZS 1554 y contamos con soldadores certificados, seguro de responsabilidad civil y equipos de última generación para garantizar calidad y seguridad en cada trabajo.</p>
+      <a href="#contacto" class="btn-dark" data-key="ab_cta">Leer Más ↗</a>
+    </div>
+    <div class="about-img">
+      <img src="img/AboutUs.png" alt="Equipo True Blue Welding"/>
+    </div>
+  </div>
+  <div class="container stats-mini">
+    <div class="stat-mini"><span class="stat-num">12+</span><span data-key="sm1">Años de experiencia</span></div>
+    <div class="stat-mini"><span class="stat-num">350+</span><span data-key="sm2">Proyectos completados</span></div>
+    <div class="stat-mini"><span class="stat-num">40+</span><span data-key="sm3">Socios industriales</span></div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIOS ════════════════════════════════════════════════════════════ -->
+<section class="section bg-teal-dark">
+  <div class="container">
+    <p class="label label-light" data-key="test_label">TESTIMONIOS</p>
+    <h2 class="text-white" data-key="test_h2">Lo que dicen nuestros clientes</h2>
+    <div class="test-grid">
+      <div class="test-card">
+        <p data-key="t1">"Excelente trabajo en nuestro galpón. Estructura impecable, dentro del plazo y con atención al detalle que pocas empresas ofrecen."</p>
+        <strong>James M. – Wetherill Park Industries</strong>
+      </div>
+      <div class="test-card">
+        <p data-key="t2">"Contratamos a True Blue para las barandas y escaleras de nuestro proyecto. El resultado fue perfecto y el equipo muy profesional."</p>
+        <strong>Sarah K. – Parramatta Properties</strong>
+      </div>
+      <div class="test-card">
+        <p data-key="t3">"Servicio de soldadura móvil de primera. Vinieron al sitio, resolvieron el problema rápido y a buen precio. Los recomiendo."</p>
+        <strong>Carlos R. – Hills District</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACTO ════════════════════════════════════════════════════════════════ -->
+<section id="contacto" class="section bg-white">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <p class="label" data-key="ct_label">CONTÁCTANOS</p>
+      <h2 data-key="ct_h2">¿Listo para tu próximo proyecto?</h2>
+      <p data-key="ct_p">Estamos disponibles para consultas, visitas en sitio y presupuestos sin cargo. Contáctanos por cualquiera de estos medios.</p>
+      <ul class="contact-list">
+        <li>📍 <span data-key="ct_loc">Sydney, NSW, Australia</span></li>
+        <li>📞 <a href="tel:+61400000000">+61 400 000 000</a></li>
+        <li>✉️ <a href="mailto:info@trueblue welding.com.au">info@truebluewelding.com.au</a></li>
+        <li>🕐 <span data-key="ct_hrs">Lun–Vie 7:00 AM – 5:00 PM · Urgencias 24/7</span></li>
+      </ul>
+      <a href="https://wa.me/61400000000" class="btn-whatsapp" target="_blank">💬 WhatsApp</a>
+    </div>
+    <div class="contact-form-box">
+      <form onsubmit="return false;">
+        <input type="text" placeholder="" data-ph-key="f_name" class="f-input"/>
+        <input type="email" placeholder="" data-ph-key="f_email" class="f-input"/>
+        <input type="text" placeholder="" data-ph-key="f_subject" class="f-input"/>
+        <textarea rows="4" placeholder="" data-ph-key="f_msg" class="f-input"></textarea>
+        <button type="submit" class="btn-primary full" data-key="f_send">Enviar Mensaje ↗</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══ COTIZACIÓN ══════════════════════════════════════════════════════════════ -->
+<section id="cotizacion" class="section bg-light">
+  <div class="container">
+    <p class="label" data-key="cot_label">COTIZACIÓN</p>
+    <h2 data-key="cot_h2">Solicita tu presupuesto sin costo</h2>
+    <p data-key="cot_p">Completa el formulario y te responderemos dentro de 24 horas con un presupuesto detallado.</p>
+    <form class="quote-form" onsubmit="return false;">
+      <div class="form-row">
+        <input type="text"   class="f-input" placeholder="" data-ph-key="q_name"/>
+        <input type="text"   class="f-input" placeholder="" data-ph-key="q_phone"/>
+      </div>
+      <div class="form-row">
+        <input type="email"  class="f-input" placeholder="" data-ph-key="q_email"/>
+        <select class="f-input" id="q_service">
+          <option value="" data-key="qs_placeholder">Tipo de servicio...</option>
+          <option data-key="qs1">Soldadura Estructural</option>
+          <option data-key="qs2">Fabricación a Medida</option>
+          <option data-key="qs3">Instalación en Sitio</option>
+          <option data-key="qs4">Sector Residencial</option>
+          <option data-key="qs5">Mantenimiento Industrial</option>
+          <option data-key="qs6">Mobile Welding</option>
+          <option data-key="qs7">Otro</option>
+        </select>
+      </div>
+      <input type="text" class="f-input" placeholder="" data-ph-key="q_location"/>
+      <textarea rows="4" class="f-input" placeholder="" data-ph-key="q_desc"></textarea>
+      <button type="submit" class="btn-primary" data-key="q_send">Solicitar Cotización ↗</button>
+    </form>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="logo-box logo-box-footer">
+        <span class="logo-true">TRUE BLUE</span>
+        <span class="logo-sub">WELDING SERVICES</span>
+      </div>
+      <p data-key="ft_tagline">Soldadura profesional en Sydney, Australia.</p>
+      <nav class="footer-nav">
+        <a href="#inicio"    data-key="nav_inicio">Inicio</a>
+        <a href="#servicios" data-key="nav_servicios">Servicios</a>
+        <a href="#proyectos" data-key="nav_proyectos">Proyectos</a>
+        <a href="#acerca"    data-key="nav_acerca">Acerca De</a>
+        <a href="#contacto"  data-key="nav_contacto">Contáctanos</a>
+      </nav>
+    </div>
+    <div>
+      <h4 data-key="ft_office">OFICINA CENTRAL</h4>
+      <p>Sydney, NSW, Australia</p>
+      <p>+61 400 000 000</p>
+      <p>info@truebluewelding.com.au</p>
+    </div>
+    <div>
+      <h4 data-key="ft_social">REDES SOCIALES</h4>
+      <p><a href="#">Facebook</a></p>
+      <p><a href="#">Instagram</a></p>
+      <p><a href="#">LinkedIn</a></p>
+    </div>
+    <div>
+      <h4 data-key="ft_query">CONSULTAS</h4>
+      <p data-key="ft_q_p">Solicita una cotización sin cargo.</p>
+      <a href="#cotizacion" class="btn-cta" data-key="nav_cta">Obtener Cotización ↗</a>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <a href="#" data-key="ft_privacy">Política de Privacidad</a>
+    <a href="#inicio" data-key="ft_top">Volver Arriba ↑</a>
+    <span data-key="ft_copy">© 2026 True Blue Welding Services Ltd Pty. Todos los derechos reservados.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
